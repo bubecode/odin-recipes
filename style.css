@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin:0;
+    /* outline: .5px dashed green; */
+box-sizing: border-box;
+line-height: 1.5;
+}
+
+body {
+    background-color: rgba(188, 184, 178, 0.346);
+    font-family:"Arial,Helvetica,sans-serif";
+}
+
+
+.card {
+    /* width: 400px; */
+    /* background-color:tomato; */
+    margin: 20px 30px;
+    padding: 10px;
+    text-align: center;
+    
+    
+}
+.article-heading {
+    font-weight: bold;
+    color: wheat;
+    border-bottom: 0.5px dashed yellow;
+    margin-bottom: 10px;
+    width: 200px;
+}
+.card  h1{
+    font-weight: bold;
+    color: black;
+    
+}
+
+ ul {
+    list-style: none;
+    
+}
+
+a {
+    text-decoration: none;
+    color:rgb(151, 105, 21)
+}
+
+.content {
+    text-align: left;
+    background-color: rgba(6, 5, 27, 0.854);
+    margin: 10px;
+    padding: 12px;
+    color: white;
+    border: 1px dashed wheat
+   
+}
+
+ a {
+    border: .5px dashed yellow;
+    background-color: rgba(6, 5, 27, 0.854);
+    width: 300px;
+    /* padding: 30px; */
+    padding: 12px;
+    margin:200px
+}
+
+
+
